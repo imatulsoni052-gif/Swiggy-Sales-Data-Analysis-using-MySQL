@@ -2,21 +2,21 @@
 A SQL-based analytical case study on Swiggy sales data, uncovering insights into customer behavior, restaurant performance, order trends, and delivery efficiency to support data-driven business decisions.
 # 🍔 Swiggy Sales Analytics Dashboard
 
-### 📊 SQL-Based Data Analysis Project
+### SQL-Based Data Analysis Project
 
-🚀 **Transforming raw data into actionable business insights using MySQL**
+ **Transforming raw data into actionable business insights using MySQL**
 
----
 
-## 📌 Project Overview
+
+##  Project Overview
 
 This project focuses on analyzing Swiggy's sales dataset to uncover **customer behavior, restaurant performance, order trends, and delivery efficiency**.
 
 Using **advanced SQL queries**, this case study delivers meaningful insights that can help businesses improve decision-making and operational strategies.
 
----
 
-## 🎯 Objectives
+
+##  Objectives
 
 * Analyze **customer ordering patterns**
 *  Evaluate **restaurant performance & ratings**
@@ -25,9 +25,9 @@ Using **advanced SQL queries**, this case study delivers meaningful insights tha
 *  Generate **data-driven business insights**
 *  Provide **strategic recommendations**
 
----
 
-## 🗂️ Dataset Overview
+
+##  Dataset Overview
 
 The dataset consists of the following key tables:
 
@@ -44,33 +44,33 @@ The dataset consists of the following key tables:
 * One order → One delivery partner
 * One delivery partner → Multiple deliveries
 
----
 
-## 📊 Key Insights
 
-### 👥 Customer Distribution
+##  Key Insights
+
+###  Customer Distribution
 
 * Major concentration in **Delhi & Mumbai**
 * Enables **targeted marketing strategies**
 
-### 🍴 Restaurant Performance
+###  Restaurant Performance
 
 * Top restaurants dominate **revenue & ratings**
 * Opportunity to improve underperforming outlets
 
-### 📦 Order Patterns
+### Order Patterns
 
 * Loyal customers show **consistent ordering behavior**
 * Peak order times identified for optimization
 
-### 🚴 Delivery Performance
+###  Delivery Performance
 
 * Top delivery partners handle **maximum orders & customers**
 * Efficiency directly impacts customer satisfaction
 
----
 
-## 🧠 Advanced SQL Analysis
+
+##  Advanced SQL Analysis
 
  Customer segmentation
  Revenue analysis by restaurant
@@ -78,35 +78,35 @@ The dataset consists of the following key tables:
  Delivery partner performance ranking
  Complex joins & subqueries
 
+
+
+##  Tools & Technologies
+
+*  **MySQL** (Core Analysis)
+*  **SQL Joins & Aggregations**
+*  Data Analysis Techniques
+
+
+
+##  Business Recommendations
+
+*  Focus marketing on high-density cities
+*  Improve low-performing restaurants
+*  Optimize delivery during peak hours
+*  Reward top delivery partners
+*  Re-engage inactive customers
+
 ---
 
-## 📈 Tools & Technologies
-
-* 💻 **MySQL** (Core Analysis)
-* 📊 **SQL Joins & Aggregations**
-* 🧮 Data Analysis Techniques
-
----
-
-## 💡 Business Recommendations
-
-* 🎯 Focus marketing on high-density cities
-* ⭐ Improve low-performing restaurants
-* ⏰ Optimize delivery during peak hours
-* 🤝 Reward top delivery partners
-* 🔄 Re-engage inactive customers
-
----
-
-## 👨‍💻 About Me
+##  About Me
 
 **Atul Soni**
-📧 Email: [imatulsoni052@gmail.com](mailto:imatulsoni052@gmail.com)
+ Email: [imatulsoni052@gmail.com](mailto:imatulsoni052@gmail.com)
 🔗 LinkedIn: https://www.linkedin.com/in/atul-soni-ab4638393
 
 ---
 
-## 🌟 Why This Project Stands Out
+##  Why This Project Stands Out
 
  Real-world business case study
  End-to-end SQL analysis
