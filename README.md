@@ -96,7 +96,7 @@ The dataset consists of the following key tables:
 *  Reward top delivery partners
 *  Re-engage inactive customers
 
----
+
 
 ##  About Me
 
@@ -104,7 +104,6 @@ The dataset consists of the following key tables:
  Email: [imatulsoni052@gmail.com](mailto:imatulsoni052@gmail.com)
 🔗 LinkedIn: https://www.linkedin.com/in/atul-soni-ab4638393
 
----
 
 ##  Why This Project Stands Out
 
@@ -114,10 +113,9 @@ The dataset consists of the following key tables:
  Clean and structured approach
  Strong portfolio project for data roles
 
----
+
 
 ## ⭐ If you like this project
 
 Give it a ⭐ on GitHub and feel free to connect!
 
----
